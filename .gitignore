@@ -1,5 +1,4 @@
 research/
 *.log
 node_modules/
-__pycache__/
 engine_source.py
